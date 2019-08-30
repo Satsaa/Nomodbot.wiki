@@ -217,7 +217,7 @@ Get a random or specific urban definition: `{alias} [<term...>]`
 
 ### Wiki
 Aliases: ?wiki  
-Get the Wikipedia summary of a subject: `{command} <subject...>`  
+Get the Wikipedia summary of *subject*: `{command} <subject...>`  
 
 ### RichPresence
 Aliases: ?mode  
