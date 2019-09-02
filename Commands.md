@@ -21,7 +21,8 @@ Remove *user* from the whitelist of *command*: `{alias} <user> <command>`
 ### Command
 Aliases: ?command  
 Add *command* of `plugin`: `{alias} add <command> <plugin>`  
-Copy *command* to `new command`: `{alias} copy <command> <new command>`  
+Copy *command* to `new command`: `{alias} copy <command> <new command>` 
+Rename `old command` to `new command`: `{alias} edit <old command> <new command>`    
 Delete *command*: `{alias} del <command>`  
 Change plugin of *command* to `plugin`: `{alias} edit <command> <plugin>`  
 Disable *command*: `{alias} disable <command>`  
