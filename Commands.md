@@ -129,7 +129,7 @@ Show oldest suggestions that hasn\'t been read: `{alias} OLD`
 Count of unread suggestions: `{alias} COUNT`  
 
 ### Crimes
-Aliases: $crimes  
+Aliases: ?crimes  
 Show how many crimes you or *user* has committed in {channel}: `{alias} [<user>]`  
 
 ### Firstseen
@@ -227,3 +227,22 @@ Get the Wikipedia summary of *subject*: `{command} <subject...>`
 Aliases: ?mode  
 Get {channel} steam rich presence info: `{alias}`  
 Set {channel} steam id: `{alias} set <steam_id>`  
+
+### Giveaway
+Aliases: ?giveaway  
+Get giveaway status: {alias}  
+Create a giveaway: {alias} start [<userlevel>]  
+Change minimum required userlevel or change userlevels power: {alias} userlevel [<power>]  
+Change userlevel power: {alias} setpower <userlevel> <0-Infinity>  
+Pick a winner or multiple: {alias} pick [<count>]  
+Pause the giveaway: {alias} pause  
+Unpause the giveaway: {alias} unpause  
+End the giveaway: {alias} end  
+Join the giveaway: {alias} join  
+Leave the giveaway: {alias} leave  
+Create join command: {alias} createjoin <command>  
+
+##### Join command:  
+Join the giveaway: {alias}  
+Leave the giveaway: {alias} leave  
+
