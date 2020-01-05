@@ -251,6 +251,5 @@ Aliases: !joinmychannel, ?joinmychannel, !joinchannel, ?joinchannel
 Instruct the bot to join your channel: `{alias}`  
 
 ### Leave my channel
-Aliases:
-!partmychannel, ?partmychannel, !partchannel, ?partchannel, !leavemychannel, ?leavemychannel, !leavechannel, ?leavechannel  
+Aliases: !partmychannel, ?partmychannel, !partchannel, ?partchannel, !leavemychannel, ?leavemychannel, !leavechannel, ?leavechannel  
 Instructs the bot to leave your channel: `{alias}`  
