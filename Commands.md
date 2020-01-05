@@ -1,5 +1,5 @@
 
-Most commands with $ prefix are bot admin only commands.  
+Most commands with $ prefix are bot admin (the developer) only commands.  
 If a command looks like it gives you unreasonable power, it's probably only for channel moderators.  
 Additionally some subcommands require higher privileges (?quote add).
 
@@ -40,7 +40,7 @@ Display enabled commands: `{alias} [<0-10>]`
 
 ### Help
 Aliases: ?help, ?usage  
-Display usage instructions of command: {alias} <COMMAND>
+Display usage instructions of *command*: `{alias} <COMMAND>`
 
 ### Response
 Aliases: ?response  
@@ -230,19 +230,19 @@ Set {channel} steam id: `{alias} set <steam_id>`
 
 ### Giveaway
 Aliases: ?giveaway  
-Get giveaway status: {alias}  
-Create a giveaway: {alias} start [<userlevel>]  
-Change minimum required userlevel or change userlevels power: {alias} userlevel [<power>]  
-Change userlevel power: {alias} setpower <userlevel> <0-Infinity>  
-Pick a winner or multiple: {alias} pick [<count>]  
-Pause the giveaway: {alias} pause  
-Unpause the giveaway: {alias} unpause  
-End the giveaway: {alias} end  
-Join the giveaway: {alias} join  
-Leave the giveaway: {alias} leave  
-Create join command: {alias} createjoin <command>  
+Get giveaway status: `{alias}`  
+Create a giveaway: `{alias} start [<userlevel>]`  
+Change minimum required userlevel or change userlevels power: `{alias} userlevel [<power>]`  
+Change userlevel power: `{alias} setpower <userlevel> <0-Infinity>`  
+Pick a winner or multiple: `{alias} pick [<count>]`  
+Pause the giveaway: `{alias} pause`  
+Unpause the giveaway: `{alias} unpause`  
+End the giveaway: `{alias} end`  
+Join the giveaway: `{alias} join`  
+Leave the giveaway: `{alias} leave`  
+Create join command: `{alias} createjoin <command>`  
 
 ##### Join command:  
-Join the giveaway: {alias}  
-Leave the giveaway: {alias} leave  
+Join the giveaway: `{alias}`  
+Leave the giveaway: `{alias} leave`  
 
