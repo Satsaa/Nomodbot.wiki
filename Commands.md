@@ -246,3 +246,10 @@ Create join command: `{alias} createjoin <command>`
 Join the giveaway: `{alias}`  
 Leave the giveaway: `{alias} leave`  
 
+### Join my channel
+Aliases: !joinmychannel, ?joinmychannel, !joinchannel, ?joinchannel  
+Instruct the bot to join your channel: `{alias}`  
+
+### Leave my channel
+Aliases: !partmychannel, ?partmychannel, !partchannel, ?partchannel, !leavemychannel, ?leavemychannel, !leavechannel, ?leavechannel  
+Instructs the bot to leave your channel: `{alias}`  
