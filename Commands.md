@@ -66,7 +66,7 @@ Aliases: $part
 Parts *channels*: `{alias} <channels...>`  
 
 ### Logger
-Aliases: $logger
+Aliases: $logger  
 Enable or disable a logging *category*: `{alias} enable|disable <category>`
 
 
@@ -102,7 +102,7 @@ Update from repository and restart bot: `{alias} [<branch>]`
 
 
 ### ManlyQuote
-**Only moderators and up can edit quotes**
+**Only moderators and up can edit quotes**  
 Aliases: ?manlyquote  
 Show a random or specific manly quote: `{alias} [<index>]`  
 Add new manly *quote*: `{alias} add <quote...>`  
@@ -111,7 +111,7 @@ Insert new manly *quote* at *index*: `{alias} insert <index> <quote...>`
 Delete manly *quote* at *index*: `{alias} del <index>`  
 
 ### Quote
-**Only moderators and up can edit quotes**
+**Only moderators and up can edit quotes**  
 Aliases: ?quote  
 Show a random or specific quote: `{alias} [<index>]`  
 Add new *quote*: `{alias} add <quote...>`  
