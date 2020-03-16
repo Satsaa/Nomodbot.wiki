@@ -48,7 +48,7 @@ Display enabled commands: `{alias} [<0-10>]`
 
 ### Corona
 Aliases: ?corona  
-Get todays global or *country*-specific corona stats: {alias} [<country...>]  
+Display todays global or *country*-specific corona stats: {alias} [<country...>]  
 
 ### Help
 Aliases: ?help, ?usage  
