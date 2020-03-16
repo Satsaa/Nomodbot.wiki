@@ -3,6 +3,14 @@ Most commands with $ prefix are bot admin (the developer) only commands.
 If a command looks like it gives you unreasonable power, it's probably only for channel moderators.  
 Additionally some subcommands require higher privileges (?quote add).
 
+### Join my channel
+Aliases: !joinmychannel, ?joinmychannel, !joinchannel, ?joinchannel  
+Instruct the bot to join your channel: `{alias}`  
+
+### Leave my channel
+Aliases: !leavemychannel, ?leavemychannel, !leavechannel, ?leavechannel  
+Instructs the bot to leave your channel: `{alias}`  
+
 ### Blacklist
 Aliases: ?blacklist  
 Forbid *user* from using *command*: `{alias} <user> <command>`  
@@ -37,6 +45,10 @@ Aliases: ?commands, $aliases
 Display disabled commands: `{alias} disabled [<0-10>]`  
 Display hidden commands: `{alias} hidden [<0-10>]`  
 Display enabled commands: `{alias} [<0-10>]`  
+
+### Corona
+Aliases: ?corona  
+Get todays global or *country*-specific corona stats: {alias} [<country...>]  
 
 ### Help
 Aliases: ?help, ?usage  
@@ -245,11 +257,3 @@ Create join command: `{alias} createjoin <command>`
 ##### Join command:  
 Join the giveaway: `{alias}`  
 Leave the giveaway: `{alias} leave`  
-
-### Join my channel
-Aliases: !joinmychannel, ?joinmychannel, !joinchannel, ?joinchannel  
-Instruct the bot to join your channel: `{alias}`  
-
-### Leave my channel
-Aliases: !leavemychannel, ?leavemychannel, !leavechannel, ?leavechannel  
-Instructs the bot to leave your channel: `{alias}`  
