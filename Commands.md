@@ -164,6 +164,10 @@ Show a random message someone or *user* has sent: `{alias} [<USER>]`
 Aliases: ?totallines  
 Show the total messages sent in {channel}: `{alias}`  
 
+### TopLines
+Aliases: ?toplines, ?topchatters
+Shows the top 10 chatters of the channel
+
 ### UserQuote
 Aliases: ?userquote  
 Show a random or specific message you have sent: `{alias} [<index>]`  
