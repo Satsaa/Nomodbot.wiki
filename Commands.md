@@ -55,6 +55,8 @@ Aliases: ?help, ?usage
 Display usage instructions of *command*: `{alias} <COMMAND>`
 
 ### Response
+Supports variables in the syntax of ${VARIABLE}
+Supported variables: channel, user, command, paramN
 Aliases: ?response  
 Create a response *command* which outputs *message*: `{alias} add <command> <message...>`  
 Edit a response *command* to output *message*: `{alias} edit <command> <message...>`  
