@@ -46,10 +46,6 @@ Display disabled commands: `{alias} disabled [<0-10>]`
 Display hidden commands: `{alias} hidden [<0-10>]`  
 Display enabled commands: `{alias} [<0-10>]`  
 
-### Corona
-Aliases: ?corona  
-Display todays global or *country*-specific corona stats: {alias} [<country...>]  
-
 ### Help
 Aliases: ?help, ?usage  
 Display usage instructions of *command*: `{alias} <COMMAND>`
